@@ -2,7 +2,7 @@
 
 [中文](#中文) · [English](#english)
 
-**在线使用 / Try it online: <https://jxdotliu.github.io/revision-crutch/>**
+**在线使用 / Try it online: [<https://jxdotliu.github.io/revision-crutch/>](https://github.com/JXdotLiu/revision-crutch)**
 
 ---
 
